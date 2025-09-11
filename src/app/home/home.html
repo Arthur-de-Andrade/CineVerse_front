@@ -53,19 +53,19 @@
 
     <div class="filmes-container" id="geral-row">
       <div class="filme">
-        <a href="detalhes.html?id=1" class="filme">
+        <a [routerLink]="['/detalhes', filme.id]" class="filme">Coringa</a>
         <img src="../assets/imagens/Coringa.jpg" alt="Coringa" >
         <div class="filme-titulo">Coringa</div>
       </a>
       </div>
       <div class="filme">
-        <a href="detalhes.html?id=2" class="filme">
+        <a [routerLink]="['/detalhes', filme.id]" class="filme">Guerra</a>
         <img src="../assets/guerra.jpg" alt="Guerra" id="2">
         <div class="filme-titulo">Guerra</div>
         </a>
       </div>
       <div class="filme">
-        <a href=" detalhes.html?id3" class="filme">
+        <a [routerLink]="['/detalhes', filme.id]" class="filme">Rei leão</a>
         <img src="../assets/leao.rei.jpg" alt="Rei Leão" id="3">
         <div class="filme-titulo">Rei Leão</div>
         </a>
